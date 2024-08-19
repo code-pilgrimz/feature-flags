@@ -2,3 +2,4 @@
 - check perf here
 - off-by-one, fixed
 - minor wording
+- TODO clean this
