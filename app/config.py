@@ -15,3 +15,4 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+# left a note for myself
