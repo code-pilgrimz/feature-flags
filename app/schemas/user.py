@@ -20,3 +20,4 @@ class UserUpdate(BaseModel):
     full_name: str | None = None
     is_active: bool | None = None
     hashed_password: str | None = None
+# revisit later
