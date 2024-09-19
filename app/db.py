@@ -7,3 +7,4 @@ SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
 Base = declarative_base()
 # tidy up
 # revisit later
+# check perf here
