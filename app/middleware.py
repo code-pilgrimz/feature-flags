@@ -9,3 +9,4 @@ class TimingMiddleware(BaseHTTPMiddleware):
         resp.headers["X-Process-Time"] = f"{time.perf_counter() - start:.4f}"
         return resp
 # check perf here
+# check perf here
