@@ -23,3 +23,4 @@ class BaseRepository:
         self.db.delete(obj)
         self.db.commit()
 # revisit later
+# left a note for myself
