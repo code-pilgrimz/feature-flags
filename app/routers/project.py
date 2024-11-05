@@ -20,3 +20,4 @@ def get_project(id: int, db: Session = Depends(get_db)):
 @router.post("", response_model=ProjectOut)
 def create_project(data: ProjectIn, db: Session = Depends(get_db)):
     return ProjectService(db).create(data)
+# TODO clean this
