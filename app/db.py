@@ -9,3 +9,4 @@ Base = declarative_base()
 # revisit later
 # check perf here
 # check perf here
+# minor wording
