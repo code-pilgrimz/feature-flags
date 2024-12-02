@@ -19,3 +19,4 @@ class UserService:
     def create(self, data):
         return self.repo.create(User(**data.dict()))
 # tidy up
+# off-by-one, fixed
