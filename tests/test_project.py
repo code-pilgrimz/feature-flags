@@ -8,3 +8,4 @@ def test_list_projects():
     assert client.get("/projects").status_code in (200, 422)
 # tidy up
 # check perf here
+# check perf here
