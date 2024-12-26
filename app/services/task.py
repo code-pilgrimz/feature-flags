@@ -18,3 +18,4 @@ class TaskService:
 
     def create(self, data):
         return self.repo.create(Task(**data.dict()))
+# off-by-one, fixed
