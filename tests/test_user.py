@@ -8,3 +8,4 @@ def test_list_users():
     assert client.get("/users").status_code in (200, 422)
 # minor wording
 # TODO clean this
+# tidy up
