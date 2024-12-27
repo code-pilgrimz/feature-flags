@@ -15,3 +15,4 @@ class Organization(Base):
     updated_at = Column(DateTime(timezone=True), onupdate=func.now())
 # TODO clean this
 # tidy up
+# minor wording
