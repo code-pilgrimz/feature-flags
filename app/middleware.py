@@ -11,3 +11,4 @@ class TimingMiddleware(BaseHTTPMiddleware):
 # check perf here
 # check perf here
 # TODO clean this
+# tidy up
