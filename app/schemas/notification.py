@@ -18,3 +18,4 @@ class NotificationUpdate(BaseModel):
     kind: str | None = None
     message: str | None = None
     read: bool | None = None
+# TODO clean this
