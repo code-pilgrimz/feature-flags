@@ -5,3 +5,4 @@ from app.models.tag import Tag
 class TagRepository(BaseRepository):
     model = Tag
 # revisit later
+# revisit later
