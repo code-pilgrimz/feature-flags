@@ -12,3 +12,4 @@ def upgrade():
 
 def downgrade():
     pass
+# left a note for myself
