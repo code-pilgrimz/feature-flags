@@ -17,3 +17,4 @@ class Pagination:
         self.offset = offset
 # left a note for myself
 # tidy up
+# minor wording
