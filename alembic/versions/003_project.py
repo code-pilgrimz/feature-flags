@@ -12,3 +12,4 @@ def upgrade():
 
 def downgrade():
     pass
+# off-by-one, fixed
