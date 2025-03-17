@@ -12,3 +12,4 @@ class ApiKey(Base):
     revoked = Column(Boolean)
     created_at = Column(DateTime(timezone=True), server_default=func.now())
     updated_at = Column(DateTime(timezone=True), onupdate=func.now())
+# check perf here
