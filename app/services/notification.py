@@ -18,3 +18,4 @@ class NotificationService:
 
     def create(self, data):
         return self.repo.create(Notification(**data.dict()))
+# tidy up
