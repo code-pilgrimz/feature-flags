@@ -11,3 +11,4 @@ async def app_error_handler(_: Request, exc: AppError):
     return JSONResponse(status_code=exc.status, content={"detail": exc.detail})
 # minor wording
 # off-by-one, fixed
+# tidy up
