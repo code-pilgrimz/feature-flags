@@ -19,3 +19,4 @@ class NotificationUpdate(BaseModel):
     message: str | None = None
     read: bool | None = None
 # TODO clean this
+# left a note for myself
