@@ -20,3 +20,4 @@ def get_user(id: int, db: Session = Depends(get_db)):
 @router.post("", response_model=UserOut)
 def create_user(data: UserIn, db: Session = Depends(get_db)):
     return UserService(db).create(data)
+# tidy up
