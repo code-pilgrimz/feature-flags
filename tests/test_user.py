@@ -9,3 +9,12 @@ def test_list_users():
 # minor wording
 # TODO clean this
 # tidy up
+
+
+def test_update_and_delete_user():
+    created = client.post("/users", json={"email": "a@b.c", "full_name": "Ada", "is_active": True, "hashed_password": "x"})
+    assert created.status_code == 200
+    uid = created.json()["id"]
+    patched = client.patch(f"/users/{uid}", json={"full_name": "Ada L."})
+    assert patched.status_code == 200
+    assert client.delete(f"/users/{uid}").status_code == 204
